@@ -4,14 +4,14 @@ An AI-powered Inventory Assistant built using **Azure AI Agents**, **Azure AI Pr
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 🤖 Azure AI Agent powered by Azure OpenAI
-- 🔌 Integration with the Model Context Protocol (MCP)
-- 🛠 Tool calling using Azure AI Function Tools
-- 📦 Inventory analysis based on real-time tool outputs
-- 📈 Sales-driven inventory recommendations
-- 🐍 Built entirely with Python
+-  Azure AI Agent powered by Azure OpenAI
+-  Integration with the Model Context Protocol (MCP)
+-  Tool calling using Azure AI Function Tools
+-  Inventory analysis based on real-time tool outputs
+-  Sales-driven inventory recommendations
+-  Built entirely with Python
 
 ---
 
